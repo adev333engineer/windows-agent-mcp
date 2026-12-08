@@ -1,0 +1,38 @@
+[project]
+name = "custom-windows-mcp"
+version = "0.9.1+hardened.1"
+description = "Hardened fork of CursorTouch/Windows-MCP with Win32 fast-path, DPI-safe screenshot fallback, localized OS support, and anti-prompt-injection shield."
+requires-python = ">=3.12"
+license = { text = "MIT" }
+dependencies = [
+    "click>=8.2.1",
+    "comtypes>=1.4.15",
+    "dxcam>=0.3.0",
+    "fastmcp>=3.0",
+    "fuzzywuzzy>=0.18.0",
+    "markdownify>=1.1.0",
+    "pillow>=11.2.1",
+    "platformdirs>=4.3.8",
+    "posthog>=7.4.0",
+    "psutil>=7.0.0",
+    "pygments>=2.20.0",
+    "python-levenshtein>=0.27.1",
+    "pywin32>=311",
+    "requests>=2.33.0",
+    "tabulate>=0.9.0",
+    "thefuzz>=0.22.1",
+    "uuid7>=0.1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.9.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["windows_mcp"]

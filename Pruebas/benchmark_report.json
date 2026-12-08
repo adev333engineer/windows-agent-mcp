@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-12-06 16:16:44",
+  "unit_tests": {
+    "tests_run": 11,
+    "failures": 0,
+    "errors": 0,
+    "ok": true,
+    "duration_ms": 1633.3
+  },
+  "stdio_mcp": {
+    "init_ok": true,
+    "startup_init_ms": 1739.86,
+    "tools_list_ms": 421.03,
+    "tool_count": 22,
+    "has_security_scan": true,
+    "security_scan_call_ms": 4.98,
+    "security_scan_detected_critical": true
+  }
+}

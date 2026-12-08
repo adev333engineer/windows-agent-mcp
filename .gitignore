@@ -1,0 +1,18 @@
+# Local backups & credentials
+Backups/
+*.backup.*.json
+.env
+.env.*
+
+# Python
+.venv/
+CustomWindowsMCP/.venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Ephemeral test artifacts
+Pruebas/prueba_gui.txt
+Pruebas/native_ui_result.json
+Pruebas/winforms_uia_result.json
+*.log
